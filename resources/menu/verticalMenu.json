@@ -1,0 +1,28 @@
+{
+  "menu": [
+    {
+      "url": "/",
+      "name": "Dashboards",
+      "icon": "menu-icon tf-icons bx bx-home-circle",
+      "slug": "dashboard"
+    },
+    {
+      "icon": "menu-icon tf-icons bx bx-layout",
+      "url": "/employees/index",
+      "name": "Employees",
+      "slug": "dashboard-employees"
+    },
+    {
+      "icon": "menu-icon tf-icons bx bx-store",
+      "url": "/feedback/index",
+      "name": "Feedback",
+      "slug": "dashboard-feedback"
+    },
+    {
+      "icon": "menu-icon tf-icons bx bx-lock",
+      "url": "/logout",
+      "name": "Logout",
+      "slug": "dashboard-logout"
+    }
+  ]
+}

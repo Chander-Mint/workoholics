@@ -1,0 +1,60 @@
+@media(max-width: 991.98px) {
+    .f-88 {
+        line-height: 76px !important;
+        font-size: 66px !important;
+    }
+
+    .f-64 {
+        line-height: 57px !important;
+        font-size: 48px !important;
+    }
+
+    .f-36 {
+        font-size: 33px;
+        line-height: 38.4px;
+    }
+
+    .tag-btns {
+        gap: 10px;
+    }
+
+    .tag-btns li a {
+        font-size: 14px;
+        line-height: 16.8px;
+        letter-spacing: -0.005em;
+        padding: 14px 18px;
+        min-width: auto;
+    }
+
+    .white-block {
+        padding: 20px;
+    }
+
+    .yellow-block {
+        padding: 36px 20px;
+    }
+
+    .bg-blue {
+        padding: 54px 24px;
+    }
+
+    .my-6 {
+        margin: 70px 0;
+    }
+
+    .sub-hero{
+        padding: 0;
+    }
+
+    .sub-hero::after {
+        height: 610px;
+    }
+
+    .blog-details section {
+        margin: 70px 0;
+    }
+
+    .community-box {
+        height: 530px;
+    }
+}
